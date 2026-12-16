@@ -1,0 +1,27 @@
+# Third-party reference clones (each has its own .git)
+repos/
+
+# uv virtual environment
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Training outputs and checkpoints
+out*/
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+
+# Data files
+input.txt
+
+# Experiment tracking
+wandb/
+
+# OS / editor / secrets
+.DS_Store
+.env

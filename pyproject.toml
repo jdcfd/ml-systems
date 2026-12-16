@@ -1,0 +1,27 @@
+[project]
+name = "ml-systems"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch",
+    "numpy",
+    "tiktoken",
+    "transformers",
+    "datasets",
+    "matplotlib",
+    "tqdm",
+    "ipykernel",
+    "jupyterlab",
+    # needed by nanoGPT data/*/prepare.py (downloads the dataset)
+    "requests",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cu128" },
+]
